@@ -2,13 +2,13 @@
 
 **Go Neat, Go Fresh**
 
-Repositori ini mendokumentasikan cara berpikir dan proses pengerjaan proyek Kewirausahaan (MNU207), Kelas G, S1 Manajemen FEB Universitas Airlangga (Semester Gasal 2026). Kami menyusun catatan ini untuk menunjukkan alur kerja kami dari riset masalah, uji survei, perubahan desain, perhitungan biaya, sampai penjualan habis Batch 1.
+Repositori ini mendokumentasikan cara berpikir dan proses pengerjaan proyek Kewirausahaan (MNU207), Kelas G, S1 Manajemen FEB Universitas Airlangga (Semester Gasal 2026). Kami menyusun catatan ini untuk menunjukkan alur kerja kami dari riset masalah, uji survei, perubahan desain, perhitungan biaya, sampai penjualan 20 unit produk.
 
 <p align="center">
   <img src="images/product-front.jpg" alt="LaunDay Laundry Box tampak depan" width="360">
 </p>
 
-## Ringkasan Hasil Batch 1
+## Ringkasan Hasil Penjualan
 
 | Indikator | Target | Realisasi Aktual |
 |---|---|---|
@@ -89,14 +89,14 @@ Berdasarkan masukan itu, kami membatalkan ide tas ransel laundry. Kami mengganti
 ### Segmenting, Targeting, dan Positioning (STP)
 
 - **Segmentation:** Kami membagi pasar ke empat kelompok: mahasiswa kos di kamar 3x3 atau 3x4 meter, pekerja muda (first-jobber), penghuni apartemen bersama, dan pembeli wadah anti-bau.
-- **Targeting:** Kami memfokuskan Batch 1 ke mahasiswa kos berusia 17-25 tahun di sekitar Universitas Airlangga dan kampus Surabaya. Segmen ini punya kebutuhan langsung, mudah dijangkau lewat grup angkatan serta media sosial, dan cocok dengan sistem Pre-Order.
+- **Targeting:** Kami memfokuskan penjualan ke mahasiswa kos berusia 17-25 tahun di sekitar Universitas Airlangga dan kampus Surabaya. Segmen ini punya kebutuhan langsung, mudah dijangkau lewat grup angkatan serta media sosial, dan cocok dengan sistem Pre-Order.
 - **Positioning:** "LaunDay adalah Laundry Box kanvas lipat yang rapi dan enak dilihat, dilengkapi Charcoal Pouch penyerap bau serta motif doodle Nusantara untuk kenyamanan kamar kos anak muda."
 
 ### Bauran Pemasaran (4P)
 
 - **Product:** Wadah silinder lipat dari kain kanvas tebal dengan tutup ritsleting penuh, Charcoal Pouch anti-bau, dan sablon doodle Nusantara.
 - **Price:** Harga jual ditetapkan Rp100.000 per unit. Harga ini naik dari perkiraan awal Rp90.000 pada TM 8 setelah kami menghitung HPP aktual sebesar Rp92.500 per unit.
-- **Place:** Pada Batch 1, kami menjual lewat Pre-Order WhatsApp (80%) dan jual langsung di kampus (20%) dengan katalog Instagram `@launday.co`. Pada Batch 2, kami berencana membuka toko di Shopee dan TikTok Shop.
+- **Place:** Saat ini, kami menjual lewat Pre-Order WhatsApp (80%) dan jual langsung di kampus (20%) dengan katalog Instagram `@launday.co`. Ke depannya, kami berencana membuka toko di Shopee dan TikTok Shop.
 - **Promotion:** Kami membuat konten edukasi arang aktif dan meme Gen-Z di Instagram dengan pola relate dulu sebelum berjualan. Kami juga mempromosikan PO lewat grup mahasiswa baru dan rekomendasi teman.
 
 ### Ringkasan Business Model Canvas (9 Blok)
@@ -111,9 +111,9 @@ Berdasarkan masukan itu, kami membatalkan ide tas ransel laundry. Kami mengganti
 | Channels | Pre-Order WhatsApp (80%), jual langsung kampus (20%), Instagram `@launday.co`, dan rencana ekspansi Shopee serta TikTok Shop |
 | Customer Segments | Mahasiswa kos dan asrama (17-25 tahun) serta pekerja baru (18-28 tahun) di area perkotaan dekat kampus |
 | Cost Structure | Biaya variabel Rp92.500 per unit (Rp1.850.000) dan biaya tetap operasional Rp30.000 (total modal Rp1.880.000) |
-| Revenue Streams | Penjualan langsung LaunDay Laundry Box Rp100.000 per unit (utama) dan rencana layanan tambah cetak nama custom di Batch 2 |
+| Revenue Streams | Penjualan langsung LaunDay Laundry Box Rp100.000 per unit (utama) dan rencana layanan tambah cetak nama custom |
 
-Kami memilih sistem **Pre-Order (PO)** di Batch 1 tanpa modal eksternal. Dengan cara ini, uang pembeli menutup seluruh modal produksi Rp1.880.000 sebelum barang dikirim dan kami tidak menanggung stok sisa.
+Kami memilih sistem **Pre-Order (PO)** tanpa modal eksternal. Dengan cara ini, uang pembeli menutup seluruh modal produksi Rp1.880.000 sebelum barang dikirim dan kami tidak menanggung stok sisa.
 
 ---
 
@@ -137,9 +137,9 @@ Untuk identitas merek, kami memakai logo huruf melengkung (fluid wavy font) di d
 
 Kami tidak langsung memproduksi desain pertama. Kami menguji struktur dan biaya produksi dalam tiga tahap:
 
-| Tahap 1: Konsep Awal (TM 6) | Tahap 2: Uji Fisik Polos (TM 12) | Tahap 3: Produk Final Batch 1 |
+| Tahap 1: Konsep Awal (TM 6) | Tahap 2: Uji Fisik Polos (TM 12) | Tahap 3: Produk Final |
 |---|---|---|
-| <img src="images/proto-stage-1.jpg" alt="Prototype tahap 1 konsep 2 sekat dan mesh" width="240"> | <img src="images/proto-stage-2.jpg" alt="Prototype tahap 2 kanvas polos 3 sudut" width="240"> | <img src="images/proto-stage-3.jpg" alt="Produk final Batch 1 bersablon biru" width="240"> |
+| <img src="images/proto-stage-1.jpg" alt="Prototype tahap 1 konsep 2 sekat dan mesh" width="240"> | <img src="images/proto-stage-2.jpg" alt="Prototype tahap 2 kanvas polos 3 sudut" width="240"> | <img src="images/proto-stage-3.jpg" alt="Produk final bersablon biru" width="240"> |
 | Konsep motif flora tropis dengan 2 sekat dalam, panel mesh samping, dan kantong arang di dasar. Biaya jahit terlalu tinggi untuk target harga mahasiswa. | Kami membuat unit polos dari kain kanvas untuk mengecek kekokohan rangka silinder, kerapian jahitan samping, dan kelancaran ritsleting atas. | Kami menyederhanakan pola menjadi 1 ruang lapang dengan sablon doodle Nusantara biru 1 warna dan Charcoal Pouch agar biaya masuk ke HPP Rp92.500. |
 
 ---
@@ -158,7 +158,7 @@ Kami membeli lima komponen bahan baku utama melalui toko terverifikasi di Shopee
 | 04 | Keranjang Baju Kotor Lipat Bundar | Struktur rangka silinder lipat dasar | Rp44.900 | [Shopee](https://id.shp.ee/Gy6M2yTH) |
 | 05 | Kain Kapas 25F & 15F dengan Lem (Lapisan Bordir) | Pelapis dan pengaku struktur kain dalam | Rp3.999 | [Shopee](https://id.shp.ee/GL78eUoe) |
 
-*Catatan: Harga pada tabel di atas adalah harga katalog Shopee per satuan beli. Biaya HPP aktual per unit produksi pada Bagian 9 mengikuti pemakaian pola kain dan negosiasi produksi batch.*
+*Catatan: Harga pada tabel di atas adalah harga katalog Shopee per satuan beli. Biaya HPP aktual per unit produksi pada Bagian 9 mengikuti pemakaian pola kain dan kesepakatan harga produksi.*
 
 ### Sembilan Tahap Produksi dan Cek Mutu 3 Titik
 
@@ -176,7 +176,7 @@ Kami membeli lima komponen bahan baku utama melalui toko terverifikasi di Shopee
 
 ## 7. Keputusan Kemasan Produk
 
-Pada Batch 1, kami memilih pengemasan yang sederhana. **Kami mengemas LaunDay Laundry Box dengan plastik pelindung bening lipat datar dan stiker logo lingkar LaunDay**, tanpa hangtag atau kardus tambahan.
+Kami memilih pengemasan yang sederhana. **Kami mengemas LaunDay Laundry Box dengan plastik pelindung bening lipat datar dan stiker logo lingkar LaunDay**, tanpa hangtag atau kardus tambahan.
 
 | Foto Kemasan Aktual | Ringkasan Spesifikasi |
 |---|---|
@@ -200,9 +200,9 @@ Kami membangun kesadaran merek lewat akun Instagram `@launday.co` sebelum membuk
 |---|---|---|---|
 | <img src="images/ig-insights-30d.jpg" alt="Instagram Insights 30 hari" width="180"> | <img src="images/ig-post-kenalan.png" alt="Postingan perkenalan LaunDay" width="180"> | <img src="images/ig-post-designs.png" alt="Postingan detail desain Nusantara" width="180"> | <img src="images/ig-post-charcoal.png" alt="Postingan edukasi arang bambu aktif" width="180"> |
 
-### Alasan Kami Menunda Marketplace di Batch 1
+### Alasan Kami Menunda Marketplace pada Tahap Awal
 
-Sebanyak 86,4% responden survei nyaman berbelanja di Shopee atau Tokopedia. Meski begitu, kami memusatkan transaksi Batch 1 lewat **Pre-Order WhatsApp (16 unit / 80%)** dan **jual langsung di kampus (4 unit / 20%)**. Pada skala awal 20 unit dengan margin kotor Rp7.500 per unit, biaya admin marketplace akan menggerus laba bersih hingga mendekati nol. Kami menjadwalkan pembukaan toko Shopee dan TikTok Shop pada Batch 2 setelah HPP turun di bawah Rp90.000.
+Sebanyak 86,4% responden survei nyaman berbelanja di Shopee atau Tokopedia. Meski begitu, kami memusatkan transaksi lewat **Pre-Order WhatsApp (16 unit / 80%)** dan **jual langsung di kampus (4 unit / 20%)**. Pada skala awal 20 unit dengan margin kotor Rp7.500 per unit, biaya admin marketplace akan menggerus laba bersih hingga mendekati nol. Kami menjadwalkan pembukaan toko Shopee dan TikTok Shop setelah HPP turun di bawah Rp90.000.
 
 Dalam seluruh komunikasi digital, kami mengikuti tiga prinsip etika:
 
@@ -214,7 +214,7 @@ Dalam seluruh komunikasi digital, kami mengikuti tiga prinsip etika:
 
 ## 9. Perhitungan Biaya, Harga Jual, BEP, dan Hasil Penjualan
 
-### Rincian HPP Variabel dan Biaya Penuh (Batch 1, 20 Unit)
+### Rincian HPP Variabel dan Biaya Penuh (20 Unit)
 
 | Komponen Biaya (Acuan RAB TM 10) | Kategori | Per Unit | Total (20 Unit) |
 |---|---|---|---|
@@ -253,7 +253,7 @@ Kami mematok harga jual **Rp100.000 per unit** (1,08x HPP variabel) agar tetap m
   <img src="images/chart-bep.png" alt="Grafik Break-Even Point LaunDay 0 sampai 20 unit" width="460">
 </p>
 
-### Ringkasan Penjualan Batch 1 (1-20 November 2026)
+### Ringkasan Penjualan (1-20 November 2026)
 
 Seluruh 20 pesanan (kode transaksi `LD-001` sampai `LD-020`) berstatus terverifikasi tanpa pembatalan. Demi menjaga privasi data pribadi, nama pembeli dan tangkapan layar bukti transfer tidak dipublikasikan di repositori terbuka ini.
 
@@ -279,13 +279,13 @@ Kami menyiapkan poster promosi produk sebagai media display utama untuk menampil
 
 ## 11. Evaluasi dan Rencana Langkah Berikutnya
 
-Dari pengerjaan Batch 1, kami belajar bahwa menguji asumsi ke 22 calon pembeli sejak awal menyelamatkan kami dari membuat produk yang salah. Kritik soal kelembapan dan jamur mengubah konsep awal kami menjadi wadah khusus dengan Charcoal Pouch yang laku habis sebanyak 20 unit.
+Dari proses penjualan ini, kami belajar bahwa menguji asumsi ke 22 calon pembeli sejak awal menyelamatkan kami dari membuat produk yang salah. Kritik soal kelembapan dan jamur mengubah konsep awal kami menjadi wadah khusus dengan Charcoal Pouch yang terjual habis sebanyak 20 unit.
 
-Untuk siklus pengembangan berikutnya, kami menyiapkan tiga tahap terukur:
+Untuk pengembangan berikutnya, kami menyiapkan tiga tahap terukur:
 
-1. **Batch 2 (Jangka Pendek):** Kami akan membeli kain kanvas dan arang aktif secara grosir untuk menekan HPP di bawah Rp90.000 per unit. Kami juga akan membuka toko Shopee dan TikTok Shop serta mengumpulkan minimal 10 ulasan bintang 5.
+1. **Jangka Pendek:** Kami akan membeli kain kanvas dan arang aktif secara grosir untuk menekan HPP di bawah Rp90.000 per unit. Kami juga akan membuka toko Shopee dan TikTok Shop serta mengumpulkan minimal 10 ulasan bintang 5.
 2. **Jangka Menengah:** Kami akan membuka opsi **Add-on Name Customization** untuk menaikkan nilai transaksi rata-rata. Selain itu, kami berencana menambah pilihan ukuran, warna aksen, dan titip pajang di laundry sekitar kampus.
-3. **Jangka Panjang:** Merilis seri motif flora dan fauna daerah Nusantara lain secara berkala serta memperbesar volume produksi per batch agar margin bersih meningkat di atas 10%.
+3. **Jangka Panjang:** Merilis seri motif flora dan fauna daerah Nusantara lain secara berkala serta memperbesar volume produksi agar margin bersih meningkat di atas 10%.
 
 ---
 
