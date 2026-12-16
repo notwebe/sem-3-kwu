@@ -176,17 +176,17 @@ Kami membeli lima komponen bahan baku utama melalui toko terverifikasi di Shopee
 
 ## 7. Keputusan Kemasan Produk
 
-Pada Batch 1, kami memilih pengemasan yang sederhana. **Kami hanya menggunakan plastik pelindung bening untuk mengemas LaunDay Laundry Box**, tanpa hangtag, stiker segel, kartu cetak, atau kardus tambahan.
+Pada Batch 1, kami memilih pengemasan yang sederhana. **Kami mengemas LaunDay Laundry Box dengan plastik pelindung bening lipat datar dan stiker logo lingkar LaunDay**, tanpa hangtag atau kardus tambahan.
 
-<p align="center">
-  <img src="images/packaging-spec.png" alt="Lembar spesifikasi kemasan plastik pelindung" width="760">
-</p>
+| Foto Kemasan Aktual | Ringkasan Spesifikasi |
+|---|---|
+| <img src="images/packaging-real.jpg" alt="Foto kemasan aktual LaunDay Laundry Box dalam plastik pelindung bening" width="340"> | <img src="images/packaging-spec.png" alt="Lembar spesifikasi kemasan plastik pelindung" width="420"> |
 
 Kami mengambil keputusan ini atas tiga pertimbangan praktis:
 
 1. **Cukup melindungi:** Plastik bening menjaga kain kanvas dan sablon tetap bersih dari debu serta cipratan air sampai ke tangan pembeli.
-2. **Menjaga biaya tetap rendah:** Menghindari kemasan cetak sekunder membantu kami mempertahankan harga jual Rp100.000 per unit.
-3. **Memudahkan pengecekan:** Pembeli dan kami bisa langsung melihat kondisi fisik dan motif sablon tanpa membuka segel saat serah terima.
+2. **Menjaga biaya tetap rendah:** Menghindari kardus atau hangtag membantu kami mempertahankan harga jual Rp100.000 per unit.
+3. **Memudahkan pengecekan:** Pembeli dan kami bisa langsung melihat kondisi fisik produk saat serah terima.
 
 Pada RAB TM 10, kami menganggarkan pos kemasan sebesar Rp2.500 per unit (Rp50.000 untuk 20 unit). Angka plafon ini tetap kami catat di tabel HPP agar laporan keuangan konsisten.
 
@@ -304,6 +304,7 @@ sem-3-kwu/
     ├── proto-stage-2.jpg
     ├── proto-stage-3.jpg
     ├── chart-survey-n22.png
+    ├── packaging-real.jpg
     ├── packaging-spec.png
     ├── ig-insights-30d.jpg
     ├── ig-post-kenalan.png
