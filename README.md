@@ -75,7 +75,7 @@ Kami menyebar kuesioner daring pada 26-28 Agustus 2026 untuk menguji asumsi awal
 
 Data survei mengubah arah produk kami secara langsung. Indikator tas ransel multifungsi mendapat persetujuan paling rendah (68,2%). Pada kolom saran terbuka, responden mengingatkan bahwa mencampur fungsi tas ransel harian dengan wadah baju kotor berisiko menimbulkan lembap, kontaminasi mikroba, dan jamur.
 
-Berdasarkan masukan itu, kami membatalkan ide tas ransel laundry. Kami menggantinya menjadi **LaunDay Foldable Canvas Laundry Box** (SKU `LD-BOX-01`) dengan empat keputusan desain:
+Berdasarkan masukan itu, kami membatalkan ide tas ransel laundry. Kami menggantinya menjadi **LaunDay Foldable Canvas Laundry Box** dengan empat keputusan desain:
 
 1. Memisahkan wadah pakaian kotor sepenuhnya dari tas kuliah harian.
 2. Menambahkan tutup ritsleting penuh dan **Charcoal Pouch** (kantong arang bambu aktif) untuk menyerap lembap dan bau.
